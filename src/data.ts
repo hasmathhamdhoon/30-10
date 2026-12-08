@@ -4,7 +4,7 @@ export const profile = {
   location: 'East Sri Lanka',
   email: 'hasmathhamdhoon@gmail.com',
   image:
-    'https://media.licdn.com/dms/image/v2/D5622AQFU7Y9Wa70pKA/feedshare-shrink_800/B56aI8kp2AIUAk-/0/1796312571558?e=1798070400&v=beta&t=rCyuXbUyS-uA6E0DtQRjC8c9CZcrNwMLpcBWN0JECOQ',
+    'https://scontent.fcmb2-2.fna.fbcdn.net/v/t39.30808-6/622372750_1727558878677576_3696694641519280327_n.jpg?stp=dst-jpg_tt6&cstp=mx713x1280&ctp=s713x1280&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=669761&_nc_ohc=EJV2CTi9V8EQ7kNvwHiKVLE&_nc_oc=Adr8QoanEtKgeNvi8PW1DnSgoQk3mpHzIcR_vXwA8PK-Sdp9XUvp1FAoVFLiWvCodyw&_nc_zt=23&_nc_ht=scontent.fcmb2-2.fna&_nc_gid=peVX8sQvMRqtU7dOKdn78g&_nc_ss=7b3a8&oh=00_AQXmKTLj3o2BL51k8mfwshvjJsNDhllUW2F8UfAQv6yF8w&oe=6B1DA755',
   intro:
     'Beginner level developer.',
   about:
