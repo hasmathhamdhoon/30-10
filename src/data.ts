@@ -4,7 +4,7 @@ export const profile = {
   location: 'East Sri Lanka',
   email: 'hasmathhamdhoon@gmail.com',
   image:
-    'https://media.licdn.com/dms/image/v2/D5603AQHZO5jMJi_Z4A/profile-displayphoto-crop_800_800/B56aGgMPA9JYAI-/0/1793688925366?e=1795046400&v=beta&t=9JKuPLRD5EWtrz5fKXHl9oOz4K3T85xupu5reJ4PR3I',
+    'https://media.licdn.com/dms/image/v2/D5622AQFU7Y9Wa70pKA/feedshare-shrink_800/B56aI8kp2AIUAk-/0/1796312571558?e=1798070400&v=beta&t=rCyuXbUyS-uA6E0DtQRjC8c9CZcrNwMLpcBWN0JECOQ',
   intro:
     'Beginner level developer.',
   about:
@@ -23,8 +23,8 @@ export const navigation = [
 ]
 
 export const socialLinks = [
-  { label: 'GitHub', href: 'https://github.com/', short: 'GH' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/', short: 'in' },
+  { label: 'GitHub', href: 'https://github.com/hasmathhamdhoon', short: 'GH' },
+  { label: 'LinkedIn', href: 'www.linkedin.com/in/hasmath-hamdoon-33a360289', short: 'in' },
   { label: 'X / Twitter', href: 'https://x.com/', short: 'X' },
 ]
 
